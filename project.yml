@@ -1,0 +1,18 @@
+
+name: DualScreen
+
+options:
+  bundleIdPrefix: com.example
+
+targets:
+  DualScreen:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - Dualscreen.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.dualscreen
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
